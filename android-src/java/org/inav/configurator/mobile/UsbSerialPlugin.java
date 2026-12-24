@@ -33,7 +33,7 @@ import java.util.List;
 @CapacitorPlugin(name = "UsbSerial")
 public class UsbSerialPlugin extends Plugin implements SerialInputOutputManager.Listener {
 
-    private static final String ACTION_USB_PERMISSION = "org.inav.configurator.mobile.USB_PERMISSION";
+    private static final String ACTION_USB_PERMISSION = "io.github.bingo2023.inavconfigurator9.USB_PERMISSION";
     private static final int WRITE_TIMEOUT_MS = 2000;
 
     private UsbSerialPort port;

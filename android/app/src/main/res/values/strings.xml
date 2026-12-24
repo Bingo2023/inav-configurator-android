@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">INAV Configurator</string>
-    <string name="title_activity_main">INAV Configurator</string>
-    <string name="package_name">org.inav.configurator.mobile</string>
-    <string name="custom_url_scheme">org.inav.configurator.mobile</string>
+    <string name="app_name">INAV Configurator 9</string>
+    <string name="title_activity_main">INAV Configurator 9</string>
+    <string name="package_name">io.github.bingo2023.inavconfigurator9</string>
+    <string name="custom_url_scheme">io.github.bingo2023.inavconfigurator9</string>
 </resources>

@@ -1,20 +1,31 @@
 apply plugin: 'com.android.application'
 
+// App-Version = "version" aus der package.json des Wrappers (eine Quelle der Wahrheit).
+// versionCode = Major*100000 + Minor*1000 + Patch*10 + Stufe (rcN = N, Final = 9),
+// z.B. 9.1.1 -> 901019, 10.0.0-rc1 -> 1000001, 10.0.0 -> 1000009. Muss als Zahl hier
+// stehen, damit F-Droid neue Versionen automatisch erkennt.
+def wrapperVersion = new groovy.json.JsonSlurper().parse(file('../../package.json')).version
+
 android {
     namespace = "org.inav.configurator.mobile"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "org.inav.configurator.mobile"
+        applicationId "io.github.bingo2023.inavconfigurator9"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 3
-        versionName "9.1.1"
+        versionCode 901019
+        versionName wrapperVersion
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
              // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
+    }
+    // Kein (verschlüsselter) Abhängigkeits-Block in der APK — F-Droid lehnt ihn ab.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
     }
     buildTypes {
         release {
@@ -44,12 +55,3 @@ dependencies {
 }
 
 apply from: 'capacitor.build.gradle'
-
-try {
-    def servicesJSON = file('google-services.json')
-    if (servicesJSON.text) {
-        apply plugin: 'com.google.gms.google-services'
-    }
-} catch(Exception e) {
-    logger.info("google-services.json not found, google-services plugin not applied. Push Notifications won't work")
-}

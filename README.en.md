@@ -135,8 +135,12 @@ happens anyway: `git -C inav-configurator restore package.json yarn.lock`.
   replies still in flight being rendered as text. Purely cosmetic, no effect on the
   diff — "Clear screen" removes them.
 - The UI is built for desktop widths; a tablet or landscape orientation is recommended.
-- The APK is debug-signed (not from the Play Store) — installing requires allowing
+- The APK from GitHub does not come from an app store — installing requires allowing
   "unknown sources" for your file manager.
+- The app ID is now `io.github.bingo2023.inavconfigurator9` (formerly
+  `org.inav.configurator.mobile`). Android treats it as a new app; the old one can be
+  uninstalled. The 9.x and 10.x apps have separate IDs (`…inavconfigurator9` /
+  `…inavconfigurator10`) and can be installed side by side.
 
 ## License
 

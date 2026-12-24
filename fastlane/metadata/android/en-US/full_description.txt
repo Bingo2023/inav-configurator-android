@@ -1,0 +1,25 @@
+Set up flight controllers running <b>INAV 9.x</b> for drones, planes and flying wings directly from your phone or tablet. The app packages the original, unmodified INAV Configurator 9 and connects it to Android's USB host interface.
+
+<b>Which app do I need?</b>
+
+* INAV 9.x on the flight controller: INAV Configurator 9
+* INAV 10.x on the flight controller: INAV Configurator 10
+
+Both apps can be installed side by side. The firmware version is checked when connecting; if it does not match, only the CLI is available.
+
+<b>Features</b>
+
+* Connects by USB OTG cable (VCP, CP210x, FTDI, CH340)
+* All configuration tabs of the desktop version, including the CLI
+* Mission Control for planning waypoint missions
+* Back up and restore settings as a file
+
+<b>Not supported</b>
+
+* Flashing firmware (please use a PC)
+* The SITL simulator and TCP/UDP connections
+* Blackbox download
+
+The interface is designed for desktop screens; a tablet or landscape mode is recommended. Maps are loaded from online services such as Esri and OpenStreetMap.
+
+This is an independent community project and not an official release of the INAV team.

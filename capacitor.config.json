@@ -1,6 +1,6 @@
 {
-  "appId": "org.inav.configurator.mobile",
-  "appName": "INAV Configurator",
+  "appId": "io.github.bingo2023.inavconfigurator9",
+  "appName": "INAV Configurator 9",
   "webDir": "dist-mobile",
   "android": {
     "allowMixedContent": false

@@ -135,8 +135,12 @@ Quelle". Falls doch passiert: `git -C inav-configurator restore package.json yar
   noch unterwegs befindliche MSP-Antworten, die als Text dargestellt werden. Rein
   optisch, ohne Auswirkung auf den Diff — „Bildschirm leeren" räumt sie weg.
 - Die Oberfläche ist für Desktop-Breiten gebaut; Tablet oder Querformat empfohlen.
-- Die APK ist Debug-signiert (nicht aus dem Play Store) — bei der Installation muss
+- Die APK von GitHub kommt nicht aus einem App-Store — bei der Installation muss
   „Unbekannte Quellen" für den Datei-Manager erlaubt werden.
+- Die App-ID ist jetzt `io.github.bingo2023.inavconfigurator9` (früher
+  `org.inav.configurator.mobile`). Android sieht darin eine neue App, die alte
+  kann deinstalliert werden. Die 9er- und die 10er-App haben eigene IDs
+  (`…inavconfigurator9` / `…inavconfigurator10`) und laufen nebeneinander.
 
 ## Lizenz
 

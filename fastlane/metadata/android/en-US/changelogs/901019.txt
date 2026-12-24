@@ -1,0 +1,2 @@
+* Based on INAV Configurator 9.1.1, for flight controllers with INAV 9.x
+* First version prepared for F-Droid, with a new app ID and icon

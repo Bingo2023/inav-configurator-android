@@ -1,0 +1,1 @@
+Flugcontroller mit INAV 9.x per USB-OTG konfigurieren

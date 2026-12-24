@@ -1,0 +1,1 @@
+Configure INAV 9.x flight controllers over USB OTG
