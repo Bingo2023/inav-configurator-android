@@ -1,0 +1,3 @@
+* Vorabversion auf Basis von INAV Configurator 10.0.0-rc1
+* Nur für Flugcontroller mit INAV 10.x
+* Neu: Map Generator mit Export in einen SD-Karten-Ordner
