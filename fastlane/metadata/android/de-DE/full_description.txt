@@ -1,0 +1,26 @@
+Richte Flugcontroller mit <b>INAV 10.x</b> für Drohnen, Flugzeuge und Nurflügler direkt am Handy oder Tablet ein. Die App verpackt den originalen, unveränderten INAV Configurator 10 und verbindet ihn mit der USB-Schnittstelle von Android.
+
+<b>Welche App brauche ich?</b>
+
+* INAV 9.x auf dem Flugcontroller: INAV Configurator 9
+* INAV 10.x auf dem Flugcontroller: INAV Configurator 10
+
+Beide Apps lassen sich gleichzeitig installieren. Beim Verbinden wird die Firmware-Version geprüft; passt sie nicht, ist nur die CLI verfügbar.
+
+<b>Funktionen</b>
+
+* Verbindung per USB-OTG-Kabel (VCP, CP210x, FTDI, CH340)
+* Alle Konfigurations-Tabs der Desktop-Version, einschließlich CLI
+* Mission Control zum Planen von Wegpunkt-Missionen
+* Einstellungen als Datei sichern und wiederherstellen
+* Map Generator für Kartenkacheln und INAV-Geländedaten
+
+<b>Nicht unterstützt</b>
+
+* Firmware flashen (bitte am PC)
+* SITL-Simulator und TCP/UDP-Verbindungen
+* Blackbox-Download
+
+Die Oberfläche ist für Desktop-Bildschirme gebaut; Tablet oder Querformat empfohlen. Karten werden von Onlinediensten wie Esri und OpenStreetMap geladen.
+
+Dies ist ein unabhängiges Community-Projekt und keine offizielle Veröffentlichung des INAV-Teams.

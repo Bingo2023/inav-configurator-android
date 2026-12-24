@@ -279,7 +279,11 @@ export default defineConfig({
         for (const dir of ['tabs', 'images', 'resources', 'locale', 'locales', '_locales']) {
           const src = path.join(upstream, dir);
           if (existsSync(src)) {
-            cpSync(src, path.join(outDir, dir), { recursive: true });
+            cpSync(src, path.join(outDir, dir), {
+              recursive: true,
+              // SITL-Simulator (Linux/macOS/Windows-Programme) läuft auf Android nicht
+              filter: (file) => path.basename(file) !== 'sitl',
+            });
             console.log(`[copy-runtime-dirs] ${dir}/ → dist-mobile/${dir}/`);
           }
         }
@@ -310,6 +314,13 @@ export default defineConfig({
     alias: [
       // ---- Unsere electronAPI-Brücke (siehe android-bootstrap oben) ----
       { find: /^inav-android-bridge$/, replacement: shim('electron-api.js') },
+
+      // ---- SITL-Simulator (fertiges WASM-Modul) — Tab ist ausgeblendet ----
+      { find: /^.*\/web\/SITL-Webassembly(\.js)?$/, replacement: shim('sitl-webassembly.js') },
+
+      // ---- Update-Hinweis des Upstreams (verlinkt Desktop-Downloads) abschalten —
+      //      Updates kommen über F-Droid bzw. die GitHub-Releases ----
+      { find: /^\.\/appUpdater(\.js)?$/, replacement: shim('app-updater.js') },
 
       // ---- Falls Module serialport direkt importieren (Nebenpfade) ----
       { find: /^serialport$/, replacement: shim('serialport.js') },
