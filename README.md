@@ -8,17 +8,13 @@ Android-App: unveränderter Quellcode, verbunden mit dem Flugcontroller per **US
 
 ## Welche Version?
 
-⚠️ App **10.x** nur für Flugcontroller mit INAV 10.x, 
-App **9.1.1** für INAV 9.x.
+- **App 10.x:** für Flugcontroller mit INAV 10.x
+- **App 9.1.1:** für Flugcontroller mit INAV 9.x
 
 ## Funktionen
 
-- ✅ Alle Konfigurations-Tabs, CLI und Mission Control
-- ✅ Einstellungen als Datei sichern und wiederherstellen (CLI-Tab)
-- ✅ Map Generator (ab 10.0)
-- ❌ Firmware flashen (bitte am PC), SITL, TCP/UDP, Blackbox-Download
-
-Tablet oder Querformat empfohlen. Karten brauchen Internet.
+Vollständige Konfiguration von INAV direkt am Handy oder Tablet: Einstellungen, CLI,
+Missionsplanung, Backup usw.
 
 ## Bauen
 
