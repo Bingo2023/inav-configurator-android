@@ -8,8 +8,8 @@ Android-App: unveränderter Quellcode, verbunden mit dem Flugcontroller per **US
 
 ## Welche Version?
 
-⚠️ App **10.x** nur für Flugcontroller mit INAV 10.x, App **9.1.1** für INAV 9.x.
-10.0.0-rc1 ist ein Release Candidate.
+⚠️ App **10.x** nur für Flugcontroller mit INAV 10.x, 
+App **9.1.1** für INAV 9.x.
 
 ## Funktionen
 
