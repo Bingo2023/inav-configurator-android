@@ -8,17 +8,13 @@ Android app: unmodified source code, connected to the flight controller via **US
 
 ## Which version?
 
-⚠️ App **10.x** only for flight controllers running INAV 10.x, app **9.1.1** for INAV 9.x.
-10.0.0-rc1 is a release candidate.
+- **App 10.x:** for flight controllers running INAV 10.x (10.0.0-rc1 is a release candidate)
+- **App 9.1.1:** for flight controllers running INAV 9.x
 
 ## Features
 
-- ✅ All configuration tabs, CLI and Mission Control
-- ✅ Back up and restore settings as a file (CLI tab)
-- ✅ Map Generator (from 10.0)
-- ❌ Firmware flashing (use a PC), SITL, TCP/UDP, Blackbox download
-
-Tablet or landscape orientation recommended. Maps require internet.
+Full INAV configuration right on your phone or tablet: settings, CLI, mission planning,
+backup, etc.
 
 ## Building
 
