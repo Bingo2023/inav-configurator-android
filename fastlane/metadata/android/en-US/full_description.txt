@@ -23,3 +23,5 @@ Both apps can be installed side by side. The firmware version is checked when co
 The interface is designed for desktop screens; a tablet or landscape mode is recommended. Maps are loaded from online services such as Esri and OpenStreetMap.
 
 This is an independent community project and not an official release of the INAV team.
+
+The INAV name and logo belong to the INAV project: https://github.com/iNavFlight/inav-configurator

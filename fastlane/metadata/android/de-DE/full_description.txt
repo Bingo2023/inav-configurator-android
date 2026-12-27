@@ -23,3 +23,5 @@ Beide Apps lassen sich gleichzeitig installieren. Beim Verbinden wird die Firmwa
 Die Oberfläche ist für Desktop-Bildschirme gebaut; Tablet oder Querformat empfohlen. Karten werden von Onlinediensten wie Esri und OpenStreetMap geladen.
 
 Dies ist ein unabhängiges Community-Projekt und keine offizielle Veröffentlichung des INAV-Teams.
+
+Name und Logo INAV gehören zum INAV-Projekt: https://github.com/iNavFlight/inav-configurator
